@@ -1,0 +1,61 @@
+[
+  {
+    "name": "Goa",
+    "type": "beach",
+    "vibe": ["relaxation", "adventure", "beach"],
+    "budget_range": { "min": 25000, "max": 40000 },
+    "description": "Goa offers pristine beaches, romantic sunsets, and authentic experiences.",
+    "from_cities": {
+      "Mumbai": { "distance": "470km", "travel_time": "1 hour flight", "transport_cost": 6000 },
+      "Bangalore": { "distance": "560km", "travel_time": "1.5 hour flight", "transport_cost": 5000 },
+      "Delhi": { "distance": "1900km", "travel_time": "2.5 hour flight", "transport_cost": 8000 }
+    },
+    "hidden_gems": [
+      "Butterfly Beach - secluded paradise",
+      "Cola Beach - hidden lagoon",
+      "Divar Island - cycling trails"
+    ],
+    "romantic_spots": [
+      "Cabo de Rama Fort sunset",
+      "Private beach dinner at Agonda"
+    ]
+  },
+  {
+    "name": "Coorg",
+    "type": "mountains",
+    "vibe": ["relaxation", "mountains"],
+    "budget_range": { "min": 28000, "max": 45000 },
+    "description": "Scotland of India with coffee plantations and misty hills.",
+    "from_cities": {
+      "Bangalore": { "distance": "270km", "travel_time": "5-6 hour drive", "transport_cost": 3000 },
+      "Mumbai": { "distance": "1050km", "travel_time": "2 hour flight", "transport_cost": 8000 }
+    },
+    "hidden_gems": [
+      "Mandalpatti viewpoint",
+      "Chelavara Falls"
+    ],
+    "romantic_spots": [
+      "Coffee plantation walk",
+      "Raja's Seat sunset"
+    ]
+  },
+  {
+    "name": "Udaipur",
+    "type": "heritage",
+    "vibe": ["romantic", "relaxation"],
+    "budget_range": { "min": 35000, "max": 50000 },
+    "description": "City of Lakes with royal palaces and romantic boat rides.",
+    "from_cities": {
+      "Delhi": { "distance": "660km", "travel_time": "1.5 hour flight", "transport_cost": 7000 },
+      "Mumbai": { "distance": "750km", "travel_time": "1.5 hour flight", "transport_cost": 7500 }
+    },
+    "hidden_gems": [
+      "Badi Lake",
+      "Karni Mata Temple ropeway"
+    ],
+    "romantic_spots": [
+      "Lake Pichola boat ride",
+      "Ambrai Restaurant dinner"
+    ]
+  }
+]

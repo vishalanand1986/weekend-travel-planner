@@ -1,0 +1,28 @@
+{
+  "name": "weekend-travel-planner-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Weekend getaway planner backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "travel",
+    "weekend",
+    "planner",
+    "couples"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/community": "^0.2.32",
+    "@langchain/openai": "^0.2.10",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "hnswlib-node": "^3.0.0",
+    "langchain": "^0.2.19"
+  }
+}
